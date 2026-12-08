@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "My manager booked a five-minute quick call at 4:55. "
+    "My manager booked a five-minute call at 4:55. "
     "Forty minutes later he said, "
-    "'One last thing,' and his last thing "
+    "'One last thing,' and his one last thing "
     "had three parts."
 )
 
